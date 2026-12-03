@@ -1,5 +1,9 @@
 [
   {
+    "id": "G7osFooRZKc",
+    "title": "¿Tú ya usas agentes de IA en tu dia a dia?"
+  },
+  {
     "id": "QCSKq8J1F1g",
     "title": "Hackearon BINANCE: así robaron $6.300 MILLONES usando ingeniería social"
   },
@@ -26,9 +30,5 @@
   {
     "id": "xldHvoWnJBo",
     "title": "Reto Técnico de Factus: Construí un ERP con Facturación Electrónica"
-  },
-  {
-    "id": "9faiSt9TsBo",
-    "title": "La IA creó el Frontend... Ahora toca el BACKEND 🤯 | OpenCode + DeepSeek V4 Flash"
   }
 ]
